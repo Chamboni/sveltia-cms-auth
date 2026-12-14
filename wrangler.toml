@@ -1,3 +1,8 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+# Keep the variables set in the Cloudflare dashboard (ALLOWED_DOMAINS,
+# GITHUB_CLIENT_ID) when this repo redeploys. Secrets are always kept.
+# https://developers.cloudflare.com/workers/wrangler/configuration/
+keep_vars = true
